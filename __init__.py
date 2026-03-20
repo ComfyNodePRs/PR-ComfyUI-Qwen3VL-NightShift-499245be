@@ -1,0 +1,1 @@
+from .nightshift_qwen3vl import NODE_CLASS_MAPPINGS, NODE_DISPLAY_NAME_MAPPINGS
